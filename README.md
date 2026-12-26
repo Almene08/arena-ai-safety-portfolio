@@ -1,8 +1,5 @@
 # ARENA — Technical AI Safety Self-Study
 
-**Almene De Meran Meguimtsop**  
-PhD student in Computer Science, University of Colorado Boulder
-
 This repository documents my independent study of the Alignment Research Engineer Accelerator (ARENA) curriculum. My goal is to improve my practical research and engineering skills in AI safety, alignment, mechanistic interpretability, evaluations, and control.
 
 I am particularly interested in connecting these methods to reliable scientific reasoning and the supervision of increasingly autonomous AI agents. This repository will contain my own exercise implementations, learning notes, experiments, and reflections as I work through the curriculum.
@@ -46,3 +43,7 @@ This is a personal self-study portfolio. The official ARENA curriculum and exerc
 - [Mechanistic interpretability of evidence-following in LLMs](https://github.com/Almene08/evidence-vs-preference)
 - [Multi-agent oversight and executable constraints (team project)](https://github.com/nimayshah123/dar-executable-constraints)
 - [Academic website](https://almene08.github.io/)
+
+
+**Almene De Meran Meguimtsop**  
+PhD student in Computer Science, University of Colorado Boulder
