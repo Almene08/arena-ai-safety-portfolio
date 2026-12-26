@@ -1,4 +1,4 @@
-# ARENA — Technical AI Safety Self-Study
+# ARENA: Technical AI Safety Self-Study
 
 This repository documents my independent study of the Alignment Research Engineer Accelerator (ARENA) curriculum. My goal is to improve my practical research and engineering skills in AI safety, alignment, mechanistic interpretability, evaluations, and control.
 
